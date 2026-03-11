@@ -1,6 +1,4 @@
-pandas
-numpy
-requests
-scipy
-python-dotenv
-PyYAML
+pandas>=2.1
+requests>=2.31
+python-dateutil>=2.9
+pytz>=2024.1

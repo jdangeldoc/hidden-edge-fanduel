@@ -1,0 +1,11 @@
+# Python 
+.venv/ 
+venv/ 
+__pycache__/ 
+*.pyc 
+*.log 
+.env 
+# Data outputs 
+*.csv.bak 
+output/ 
+results/
