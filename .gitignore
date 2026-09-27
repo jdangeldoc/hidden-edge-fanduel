@@ -9,3 +9,6 @@ __pycache__/
 *.csv.bak 
 output/ 
 results/
+# non-standard virtualenv folder names (angel-env, my_env, ...)
+*-env/
+*_env/
