@@ -1,0 +1,9 @@
+{
+    "name":  "hidden-edge-fanduel",
+    "area":  "Products",
+    "goal":  "Public DFS (daily fantasy sports) lineup optimizer for FanDuel, run through run_optimizer.py.",
+    "notes":  "Python project (requirements.txt: pandas, requests, python-dateutil, pytz) with optimizer, showdown and lineup-rule scripts, rules.yaml, weights.xlsx, launch_app.bat and build_and_run.bat; git repo, last commit 2026-12-10. No .venv present in the folder.",
+    "status":  "Source present; README (2026-11-27) says entry checked, not launched; external data calls and runtime not tested.",
+    "workflow":  "Python",
+    "last_reviewed":  "2026-12-16"
+}
