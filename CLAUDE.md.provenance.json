@@ -1,0 +1,24 @@
+{
+  "project": "classic_command_center",
+  "source_files": [
+    "project.json"
+  ],
+  "source_versions": {
+    "project.json": "6417e8662ef27a475e02032887b18b548040e76517832a7da2f3b38c44e7594c"
+  },
+  "model": "unknown",
+  "provider": "manual",
+  "prompt_sha256": "23e7080fd62fdc8c62ceb72eb65c40b693e953447ebad9c99fbc611b804bfce8",
+  "policy_sha256": "6ff33531ed6864954e45ca09b77969dee6f29b8182bd4707749fd9f606b56b6c",
+  "tool_calls": [
+    "classic.project_instructions"
+  ],
+  "output_path": "CLAUDE.md",
+  "output_sha256": "23e7080fd62fdc8c62ceb72eb65c40b693e953447ebad9c99fbc611b804bfce8",
+  "evaluator_status": "passed",
+  "repo": "hidden-edge-fanduel",
+  "branch": "main",
+  "commit": "d9d148262931abff413f64025c4c165a7fb3f7d8",
+  "transformation": "project_instructions",
+  "timestamp": "2026-12-18T03:14:39.647002+00:00"
+}
